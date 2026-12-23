@@ -905,7 +905,7 @@ def fetch(
     # Check odmpy is installed
     if not check_odmpy():
         console.print(
-            '[red]odmpy is not installed.[/red]\nInstall it with: [bold]uv pip install ".[libby]"[/bold]'
+            '[red]odmpy is not installed.[/red]\nUse Python 3.11.5 or later and run [bold]uv pip install ".[libby]"[/bold]'
         )
         ctx.exit(1)
         return

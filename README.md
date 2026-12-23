@@ -7,7 +7,7 @@ The destination directory uses the [Audiobookshelf directory structure](https://
 
 - Python 3.10 or later.
 - [uv](https://docs.astral.sh/uv/) for the installation commands below.
-- odmpy for Libby downloads.
+- Python 3.11.5 or later for the optional Libby tools. Patched versions of Soup Sieve require this minimum.
 - ffmpeg to merge downloads into M4B files.
 
 ## Installation
@@ -351,6 +351,7 @@ uv sync
 uv run --locked pytest --cov=audiobook_organizer --cov-report=term-missing
 uv run --locked ruff check src tests
 uv run --locked ruff format --check src tests
+# Pre-commit requires Python 3.11 or later for patched file locks.
 uv run pre-commit install
 ```
 
