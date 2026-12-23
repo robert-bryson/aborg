@@ -32,7 +32,8 @@ dependencies = [
 
 [project.optional-dependencies]
 libby = [
-    "odmpy @ git+https://github.com/ping/odmpy.git@0.8.1",
+    "odmpy @ git+https://github.com/ping/odmpy.git@0.8.1 ; python_full_version >= '3.11.5'",
+    "soupsieve>=4.0 ; python_full_version >= '3.11.5'",
 ]
 
 [project.scripts]
@@ -48,7 +49,7 @@ packages = ["src/audiobook_organizer"]
 
 [dependency-groups]
 dev = [
-    "pre-commit>=4.5.1",
+    "pre-commit>=4.7.0 ; python_version >= '3.11'",
     "pytest>=9.0.3,<10",
     "pytest-cov>=6.0,<8",
     "ruff>=0.9",

@@ -43,7 +43,9 @@ def _odmpy_cmd() -> list[str]:
             return [sys.executable, "-m", "odmpy"]
     except (OSError, subprocess.SubprocessError):
         pass
-    raise FileNotFoundError('odmpy is not installed. Install it with: uv pip install ".[libby]"')
+    raise FileNotFoundError(
+        'odmpy is not installed. Use Python 3.11.5 or later and run uv pip install ".[libby]"'
+    )
 
 
 def _settings_dir(libby_settings: Path) -> Path:
